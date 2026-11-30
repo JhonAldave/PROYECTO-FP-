@@ -1,0 +1,20 @@
+[
+    {
+        "id_venta": "V-0002",
+        "fecha": "2026-11-27 14:39:36",
+        "items": [
+            {
+                "codigo": "104454",
+                "nombre": "PAN",
+                "cantidad": 15,
+                "precio_unitario": 0.5,
+                "costo_unitario": 0.3,
+                "subtotal": 7.5
+            }
+        ],
+        "subtotal": 7.5,
+        "igv": 1.35,
+        "total": 8.85,
+        "ganancia": 3.0
+    }
+]

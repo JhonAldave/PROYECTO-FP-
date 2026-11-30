@@ -1,0 +1,11 @@
+[
+    {
+        "codigo": "104454",
+        "nombre": "PAN",
+        "categoria": "ALIMENTOS",
+        "precio": 0.5,
+        "costo": 0.3,
+        "stock": 85,
+        "stock_minimo": 20
+    }
+]
